@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --watch src/server.js",
-    "start": "node src/server.js",
+    "dev": "node init && node --watch src/server.js",
+    "start": "node init && node src/server.js",
     "test-db": "node src/scripts/testConnection.js",
     "test-alerts": "node src/scripts/verifyAlertEngine.js",
     "test-anomalies": "node src/scripts/verifyAnomalyDetection.js",
